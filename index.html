@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SAMS - Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="passenger-body">
+<header>
+  <div class="logo">
+    <img src="ss.png" alt="Saudia Airline Logo">
+    <span>Saudi Airline</span>
+  </div>
+
+  <nav aria-label="Main Navigation">
+    <a href="index.html">Home</a>
+    <a href="login.html">Login</a>
+  </nav>
+</header>
+
+<main>
+  <div class="card">
+    <h1>Search Flights</h1>
+    <p class="subtitle">Enter your flight details</p>
+
+    <form id="searchForm" aria-label="Flight search form">
+      <label for="from">From</label>
+      <input type="text" id="from" required>
+
+      <label for="to">To</label>
+      <input type="text" id="to" required>
+
+      <label for="date">Date</label>
+      <input type="date" id="date" required>
+
+      <button type="submit" aria-label="Search Flight">Search Flight</button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <p>Contact: info@sams.com | <a href="#">Accessibility</a></p>
+  <p>© 2026 Saudi Airline Website</p>
+</footer>
+
+<script>
+  const searchForm = document.getElementById("searchForm");
+
+  searchForm.addEventListener("submit", function(e) {
+    e.preventDefault();
+    const from = document.getElementById("from").value;
+    const to = document.getElementById("to").value;
+    const date = document.getElementById("date").value;
+
+    if(from && to && date) {
+      alert(`Searching flights from ${from} to ${to} on ${date}... ✈️`);
+    }
+  });
+</script>
+
+</body>
+</html>
